@@ -1,0 +1,9 @@
+{
+  "model": "gemma3:4b",
+  "run_at": "2026-12-12T04:37:29.515164+00:00",
+  "capture_sha256": "e60951af952f06576b51770e5f5bbb82002bea8bdf72f0a2a9d7dde8cd03b0b0",
+  "actions": [
+    "inspect_history",
+    "withhold"
+  ]
+}
